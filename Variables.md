@@ -1,5 +1,5 @@
 ## Variables as function parameters
-Variables can be used as a parameter for a function. Example:rc  
+Variables can be used as a parameter for a function. Example:   
 `('$DirectoryExists($windir$)$' == '1')`
 
 ## Variable list
