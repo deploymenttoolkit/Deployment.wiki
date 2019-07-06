@@ -57,7 +57,7 @@ Returns:
 
 Example:  
 ```
-('$FileCopyForAllUsers(C:\temp\file.txt, C:\temp\file2.txt)$' == '1') 
+('$FileCopyForAllUsers(C:\temp\file.txt, Documents\file2.txt)$' == '1') 
 
 <FileCopyForAllUsers Source="C:\temp\file.txt" Target="Documents\file.txt" Overwrite="false" />
 ```
