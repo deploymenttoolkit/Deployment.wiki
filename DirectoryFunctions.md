@@ -77,7 +77,7 @@ Example:
 ```
 ('$DirectoryDelete(C:\temp)$' == '1')
 
-<DirectoryDelete Source="C:\temp" />
+<DirectoryDelete Target="C:\temp" />
 ```
 ***
 ### DirectoryDeleteForAllUsers
@@ -94,7 +94,7 @@ Example:
 ```
 ('$DirectoryDeleteForAllUsers(Documents\temp)$' == '1')
 
-<DirectoryDeleteForAllUsers Source="Documents\temp" IncludeDefaultProfile="false" IncludePublicProfile="false"/>
+<DirectoryDeleteForAllUsers Target="Documents\temp" IncludeDefaultProfile="false" IncludePublicProfile="false"/>
 ```
 ***
 ### DirectoryCreate
@@ -109,7 +109,7 @@ Example:
 ```
 ('$DirectoryCreate(C:\temp)$' == '1')
 
-<DirectoryCreate Source="C:\temp" />
+<DirectoryCreate Target="C:\temp" />
 ```
 ***
 ### DirectoryCreateForAllUsers
@@ -126,5 +126,5 @@ Example:
 ```
 ('$DirectoryCreateForAllUsers(Documents\temp)$' == '1')
 
-<DirectoryCreateForAllUsers Source="Documents\temp" IncludeDefaultProfile="false" IncludePublicProfile="false"/>
+<DirectoryCreateForAllUsers Target="Documents\temp" IncludeDefaultProfile="false" IncludePublicProfile="false"/>
 ```
