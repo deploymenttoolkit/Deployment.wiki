@@ -12,7 +12,8 @@ Create a registry key for all users:
 
 ## XML
 Some functions can be added directly as an XML attribute. If a function can be used as an attribute can be seen in the example (documentation) of the function. If it contains an XML example, then it can be used inside XML.  
-Example:
+
+### Example:
 ```
 <CustomActions>
 	<Action ExectionOrder="BeforeDeployment">
