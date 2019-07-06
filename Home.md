@@ -1,5 +1,10 @@
 # Welcome to the DeploymentToolkit wiki!
 
+**Note:  
+The DeploymentToolkit is still under heavy development. Bugs are to be expected. Please report them [here](https://github.com/deploymenttoolkit/Deployment/issues).  
+It is currently not recommended to use the DeploymentToolkit in production environments.  
+Your feedback is also wanted. Please also report any suggestions [here](https://github.com/deploymenttoolkit/Deployment/issues).**
+
 ## Examples
 See [Examples](https://github.com/deploymenttoolkit/Examples) for example deployments with the DeploymentToolkit.
 
