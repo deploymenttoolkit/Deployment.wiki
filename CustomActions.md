@@ -1,7 +1,7 @@
 Custom actions can be used to extend the deployment with several functionalities.  
 For example, custom actions can be used to copy a config file after a software has been installed.  
 
-Custom actions can be used both on install and uninstall. To use custom actions add the specific attribute to the install or uninstall XML:
+Custom actions can be used both on install and uninstall. To use custom actions add the specific element to the install or uninstall XML:
 ```
 <CustomActions>
 	<Action ExectionOrder="BeforeDeployment">
