@@ -2,4 +2,4 @@
 
 * [Basics](Basics)
 * [Variables](Variables)
-* Functions
+* [Functions](Functions)
