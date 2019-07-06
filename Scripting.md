@@ -1,5 +1,5 @@
 # Scripting
 
-* [Basics](Scripting-Basics)
+* [Basics](Basics)
 * Variables
 * Functions
