@@ -74,7 +74,7 @@ Example:
 ```
 ('$FileDelete(C:\temp\file.txt)$' == '1')
 
-<FileDelete Source="C:\temp\file.txt" />
+<FileDelete Target="C:\temp\file.txt" />
 ```
 ***
 ### FileDeleteForAllUsers
@@ -91,5 +91,5 @@ Example:
 ```
 ('$FileDeleteForAllUsers(C:\temp\file.txt)$' == '1')
 
-<FileDeleteForAllUsers Source="Documents\file.txt" IncludeDefaultProfile="false" IncludePublicProfile="false" />
+<FileDeleteForAllUsers Target="Documents\file.txt" IncludeDefaultProfile="false" IncludePublicProfile="false" />
 ```
