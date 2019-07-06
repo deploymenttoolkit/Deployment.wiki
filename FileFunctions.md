@@ -8,7 +8,7 @@ Returns:
 
 Example:  
 `('$FileExists(C:\temp\file.txt)$' == '1')`
-
+***
 ### FileMove
 Parameters:
 1. Source file
@@ -25,7 +25,7 @@ Example:
 
 <FileMove Source="C:\temp\file.txt" Target="C:\temp\file2.txt" Overwrite="false" />
 ```
-
+***
 ### FileCopy
 Parameters:
 1. Source file
@@ -42,7 +42,7 @@ Example:
 
 <FileCopy Source="C:\temp\file.txt" Target="C:\temp\file2.txt" Overwrite="false" />
 ```
-
+***
 ### FileCopyForAllUsers
 Parameters:
 1. Source file
@@ -61,7 +61,7 @@ Example:
 
 <FileCopyForAllUsers Source="C:\temp\file.txt" Target="Documents\file.txt" Overwrite="false" IncludeDefaultProfile="false" IncludePublicProfile="false" />
 ```
-
+***
 ### FileDelete
 Parameters:
 1. Path to the file
@@ -76,7 +76,7 @@ Example:
 
 <FileDelete Source="C:\temp\file.txt" />
 ```
-
+***
 ### FileDeleteForAllUsers
 Parameters:
 1. Path to the file
