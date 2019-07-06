@@ -59,7 +59,7 @@ Example:
 ```
 ('$FileCopyForAllUsers(C:\temp\file.txt, Documents\file2.txt)$' == '1') 
 
-<FileCopyForAllUsers Source="C:\temp\file.txt" Target="Documents\file.txt" Overwrite="false" />
+<FileCopyForAllUsers Source="C:\temp\file.txt" Target="Documents\file.txt" Overwrite="false" IncludeDefaultProfile="false" IncludePublicProfile="false" />
 ```
 
 ### FileDelete
@@ -91,5 +91,5 @@ Example:
 ```
 ('$FileDeleteForAllUsers(C:\temp\file.txt)$' == '1')
 
-<FileDeleteForAllUsers Source="Documents\file.txt" />
+<FileDeleteForAllUsers Source="Documents\file.txt" IncludeDefaultProfile="false" IncludePublicProfile="false" />
 ```
