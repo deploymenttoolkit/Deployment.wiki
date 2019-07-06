@@ -2,6 +2,12 @@
 Variables can be used as a parameter for a function. Example:   
 `('$DirectoryExists($windir$)$' == '1')`
 
+## EnvironmentVariables
+All EnvironmentVariables of Windows are automatically added as a variable.  
+For example: `%windir%` -> `$windir$`  
+**Note:** Environmentvariables containing a '(' or ')' are replaced with a '[' or ']'.  
+For example: `%programfiles(x86)%` -> `$programfiles[x86]$`
+
 ## Variable list
 
 ### Is64Bit
