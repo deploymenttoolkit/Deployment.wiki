@@ -1,4 +1,6 @@
 * [Home](Home)
+* [Examples](https://github.com/deploymenttoolkit/Examples)
+* [CustomActions](CustomActions)
 * [Scripting](Scripting)
   * [Basics](Basics)
   * [Variables](Variables)
