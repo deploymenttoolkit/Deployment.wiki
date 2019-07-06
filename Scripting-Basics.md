@@ -1,5 +1,3 @@
-# Scripting Basics
-
 The scripting language was designed to be simple to use and fast to process. The fundamentals are very simple:
 * Each "Group" starts with a '(' and ends with a ')'
 * Each "Group" can have exactly one condition OR multiple "Sub-Groups"
