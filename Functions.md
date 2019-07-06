@@ -5,7 +5,7 @@ For this functions, paths have to be specified relative. The path is then conver
 
 ### Examples
 Copy a file from the files directory to each user:  
-`('$FileCopyForAllUsers($DT_FilesPath$\config.ini)$, Documents\ExampleApplication\config.ini)' == '1')`
+`('$FileCopyForAllUsers($DT_FilesPath$\config.ini)$, Documents\ExampleApplication\config.ini)$' == '1')`
 
 Create a registry key for all users:  
 `('$RegCreateKeyForAllUsers(Win64, SOFTWARE\ExampleApplication, Config)$' == '1')`
