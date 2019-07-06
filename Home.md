@@ -21,5 +21,5 @@ Each deployment is "described" in an XML file. (See [Template](https://github.co
 This adds minimal overhead to each package. The XML was created to create easy to maintain packages.
 
 ## Documentation
-See [CustomActions](CustomActions) on how to use CustomActions.
+See [CustomActions](CustomActions) on how to use CustomActions.  
 See [CustomVariables](CustomVariables) on how to use CustomVariables.
